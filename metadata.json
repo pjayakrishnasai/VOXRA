@@ -1,0 +1,6 @@
+{
+  "name": "VOXRA",
+  "description": "VOXRA AI Studio - Process video, remove background, generate multi-language voiceovers, and more.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
